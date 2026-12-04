@@ -1,19 +1,37 @@
-# My GitHub Learning Project
+<!DOCTYPE html>
+<html>
+<head>
+  <base target="_top">
+  <!-- The Excel reader is loaded on demand by the Upload Roaster page. -->
+  <?!= include('Style'); ?>
+</head>
+<body>
 
-I am learning GitHub from scratch.
+<div id="loginScreen" class="login-container">
+  <div class="login-box">
+    <h1>Roaster Zetwerk</h1>
+    <p class="subtitle">Verifying your access...</p>
+    <div class="spinner"></div>
+    <p id="loginMsg"></p>
+  </div>
+</div>
 
-## What I am learning
-- Repositories
-- Commits
-- Branches
-- Push and Pull
-- Pull Requests
+<div id="mainApp" style="display:none;">
+  <nav class="navbar">
+    <div class="nav-brand">
+      <span>Roaster Zetwerk</span>
+    </div>
+    <div class="nav-menu" id="navMenu"></div>
+    <div class="nav-user">
+      <span id="userInfo"></span>
+    </div>
+  </nav>
+  <div id="content" class="content"></div>
+</div>
 
-# now i am writing my first github code.
+<div id="modalWrap"></div>
+<div id="popupWrap"></div>
 
-the first line is to identify how github is working and how i can learn from scratch.
-
-zap91 packing application to be added by the super admin in the github repo.
-
-that is rajat vishwakarma.
-
+<?!= include('JavaScript'); ?>
+</body>
+</html>
